@@ -31,15 +31,11 @@ public:
                 k = k * 10 + (s[i] - '0');
                 i++;
             }
-            words.push_back(helper(word,k));
+            ans+=(helper(word,k));
+            ans+=" ";
             i++;
         }
-        for(int i=0;i<words.size();i++){
-            if(i>0){
-                ans+=" ";
-            }
-            ans+=words[i];
-        }
+        ans.pop_back();
         return ans;
     }
 };
